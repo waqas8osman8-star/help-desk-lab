@@ -7,9 +7,12 @@ and I finished all six with a score of 94/100.
 Try the lab here: https://muse.ai/s/help-desk-lab-public-xoxd7c3xjboxzxwg/9fIW5D0AqSsG822ovyT7P8Z_A4OQBIffGTafJx6hhu8
 
 Everything here is simulated. The users, tickets, and company are made up,
-and this is practice for help desk work, not a real job. I built the lab
-with AI help: I designed it, directed the build, and tested every exercise
-myself, then worked through it as the technician.
+and this is practice for help desk work, not a real job.
+
+How this was made: I designed and directed an AI-assisted build of this
+environment, tested every exercise myself, and then worked the full ticket
+queue as the technician to earn the scores above. The AI helped build the
+practice environment, the help desk work in it is mine.
 
 ## The six labs
 
