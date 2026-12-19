@@ -4,6 +4,8 @@ This is a simulated IT help desk lab where I worked a Tier 1 ticket queue
 at a fictional company called Brightpath Logistics. Six labs, 100 points,
 and I finished all six with a score of 94/100.
 
+Try the lab here: https://muse.ai/s/help-desk-lab-public-xoxd7c3xjboxzxwg/9fIW5D0AqSsG822ovyT7P8Z_A4OQBIffGTafJx6hhu8
+
 Everything here is simulated. The users, tickets, and company are made up,
 and this is practice for help desk work, not a real job. I built the lab
 with AI help: I designed it, directed the build, and tested every exercise
